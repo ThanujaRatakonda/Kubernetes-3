@@ -32,7 +32,6 @@ spec:
             periodSeconds: 10
       volumes:
         - name: data-volume
-          hostPath:
-            path: /userdata
-            type: DirectoryOrCreate
+          persistentVolumeClaim:
+            claimName: host-pvc
 
